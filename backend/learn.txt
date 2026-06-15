@@ -1,0 +1,15 @@
+.strip() // removes trailing whitespaces at the beginning and ending of a word
+.split() // divides string into a list of substrings ["a", "b"]
+.join() // concatenate elements of a list or tuple into single string using the current string as a separator
+.replace(old, new)
+.find(sub) // this method returns an index of the element 
+.count(sub) // return the length of the element
+.capitalize //
+// to filter data by id in django, there are wo main approach,
+
+1. filter by foreignKey:
+        This uses .filter() when expect multiple items and it returns queryset or []
+
+2. filter by id of the particular data:
+        This uses .get() and it returns a single object instance or error "DoesNotExist" not a list 
+
